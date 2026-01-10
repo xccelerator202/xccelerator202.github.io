@@ -1,0 +1,1051 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Poppins;
+    transition: margin-top 0.2s ease-in-out;
+}
+
+/* NAVBAR */
+.navbar {
+    background-color: black;
+    transition: top 0.3s;
+}
+
+.navbar-hidden {
+    top: -100px; 
+}
+
+body.navbar-expanded {
+    margin-top: 250px; 
+}
+
+.nav-link {
+    margin-right: 30px;
+}
+
+  /* CAROUSEL */
+  #carouselExampleIndicators {
+    height: 100vh; 
+}
+
+/* CSS untuk gambar dalam Carousel */
+.carousel-item img {
+    object-fit: cover;
+    height: 100vh;
+    width: 100%; 
+}
+
+/* Aksen gelap di gambar carousel nya */
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.3); 
+}
+
+/* BANNER */
+#banner {
+    position: relative;
+    color: black;
+    padding-top: 5%;
+    background-color: #000000;
+    color: #ffffff;
+    padding-bottom: 5%;
+}
+
+.title {
+    font-weight: bolder;
+    margin-top: 100px;
+}
+
+.ban-img {
+    position: relative;
+    z-index: 1000;
+    width: 400px;
+    height: auto;
+    margin-left: 25%;
+    border: 2px solid #ffffff;
+}
+
+
+
+
+/* ABOUT */
+#about {
+    position: relative;
+    color: white;
+    padding-top: 5%;
+    background-color: #FFFFFF;
+    color: #333;  /* Ubah teks menjadi gelap agar lebih kontras dengan latar belakang putih */
+    padding-bottom: 2%;
+    text-align: center;
+    padding-left: 5%; /* Menambahkan padding kiri */
+    padding-right: 5%; /* Menambahkan padding kanan */
+}
+
+.about1 {
+    max-width: 1200px; /* Menyesuaikan lebar agar tidak melebihi batas */
+    margin: 0 auto; /* Agar konten terpusat */
+}
+
+.about-img {
+    position: relative;
+    z-index: 1000;
+    width: 160px;
+    height: 160px;  /* Menyesuaikan ukuran gambar supaya tidak terlalu besar */
+    border: 2px solid #000000;
+    margin-left: 30px; /* Mengubah margin kiri agar gambar lebih ke kanan */
+    margin-bottom: 20px; /* Memberikan jarak bawah */
+}
+
+.about-title {
+    margin-bottom: 5%;
+}
+
+.about-name {
+    text-align: left;
+    margin-left: 0;
+    font-weight: bold;
+    font-size: 24px;  /* Ukuran font lebih besar */
+}
+
+.about1 p {
+    text-align: justify;  /* Membuat teks rata kiri dan kanan */
+    margin-left: 0;       /* Menghapus margin kiri */
+    font-size: 16px;      /* Menyesuaikan ukuran font */
+    line-height: 1.5;     /* Memberikan jarak antar baris agar lebih mudah dibaca */
+    display: block;       /* Pastikan elemen paragraf mengalir dengan baik */
+}
+
+
+
+
+/* ===== SKILLS ===== */
+.bar-skill {
+    padding-bottom: 3%;
+}
+
+/* Container kiri & kanan */
+.flex-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.flex-column {
+    flex-basis: 48%;
+}
+
+/* Title Hard / Soft Skills */
+.skill-title {
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    position: relative;
+}
+
+
+/* Grid 2 kolom per bagian */
+.skill-grid {
+    display: flex;
+    gap: 40px;
+}
+
+/* List styling */
+.skill-list {
+    list-style: disc;
+    padding-left: 20px;
+    margin: 0;
+}
+
+.skill-list li {
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+
+.skill-title::after {
+    content: "";
+    width: 50px;
+    height: 3px;
+    background-color: #000;
+    display: block;
+    margin: 10px;
+}
+
+
+/* Education */
+.education1 {
+    position: relative;
+    color: black;
+    padding-top: 1px;
+    background-color: #000000;
+    color: #ffffff;
+    padding-bottom: 5%;
+}
+
+.title-edu {
+    text-align: center;
+    font-weight: bolder;
+     margin-top: 3%;
+    padding-bottom: 1%;
+}
+
+.border-edu {
+    border: 2px solid #D9D9D9;
+    border-radius: 20px;
+    padding: 10px;
+    background-color: transparent;
+    margin-bottom: 2.5%;
+}
+
+.content-wrapper {
+    display: flex;
+    align-items: center;
+}
+
+.topi {
+    width: 72px; 
+    height: 64px; 
+    margin-right: 10px; 
+}
+
+
+/* EXPERIENCES */
+.experiences {
+    text-align: center;
+    font-weight: bolder;
+    margin-top: 5%; 
+    padding-bottom: 1%;
+}
+
+.title-expe {
+    text-align: center;
+    font-weight: bolder;
+    margin-top: 3%;
+    padding-bottom: 1%;
+}
+
+.row-expe {
+    display: flex;
+    justify-content: space-between;
+}
+
+.border-expe {
+    border: 2px solid #D9D9D9;
+    border-radius: 20px;
+    padding: 10px;
+    background-color: transparent;
+    margin-bottom: 2.5%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    height: 100%;
+    
+}
+
+.content-wrapper {
+    display: flex;
+    align-items: center;
+}
+
+.experiences p {
+    font-weight: bold;
+    font-size: 20px;
+    margin: 0;
+}
+
+.expe-skill{
+    margin-bottom: 3%;
+}
+
+
+
+/* PORTOFOLIO */
+.portofolio1 {
+    position: relative;
+    color: black;
+    padding-top: 1px;
+    background-color: #000000;
+    color: #ffffff;
+    padding-bottom: 5%;
+}
+
+.title-porto {
+    text-align: center;
+    font-weight: bolder;
+    margin-top: 5%;
+    padding-bottom: 1%
+}
+
+.row-porto {
+    display: flex;
+    justify-content: space-between;
+}
+  
+.border-porto {
+    border: 2px solid #D9D9D9;
+    border-radius: 20px;
+    padding: 20px;
+    background-color: transparent;
+    margin-bottom: 2.5%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    height: 100%;
+    transition: transform 0.3s ease;
+}
+
+.border-porto:hover {
+    text-decoration: none;
+    outline: none;
+    transform: scale(1.05);
+}
+
+.content-wrapper {
+    display: flex;
+    align-items: center;
+}
+
+.code1 {
+    width: 64px;
+    height: 52px;
+    margin-right: 15px;
+}
+
+.cube1 {
+    width: 64px;
+    height: 64px;
+    margin-right: 15px;
+}
+
+.portofolio1 p {
+    font-weight: bold;
+    font-size: 20px;
+    margin: 0;
+}
+
+.porto-porto{
+    margin-bottom: 3%;
+}
+
+
+
+
+/* LANGUAGE */
+.language1 {
+    position: relative;
+    color: white;
+    padding-top: 5%;
+    background-color: #FFFFFF;
+    color: #000000;
+    padding-bottom: 5%;
+    text-align: center;
+}
+
+.title-lang {
+    text-align: center;
+    font-weight: bolder;
+    margin-top: 1%;
+    padding-bottom: 2%;
+}
+
+.border-lang {
+    border: 2px solid #D9D9D9;
+    border-radius: 20px;
+    padding: 10px;
+    background-color: transparent;
+    margin-bottom: 2.5%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    height: 100%;
+    
+}
+
+.content-wrapper-lang {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.text-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; 
+}
+
+.language1 .judul-bahasa {
+    font-weight: bold;
+    font-size: 30px;
+    margin: 0;
+}
+
+.language1 p {
+    font-weight: lighter;
+    font-size: 20px;
+    margin: 0;
+}
+
+.lang-type{
+    margin-bottom: 3%;
+}
+
+
+
+
+/* CONTACT */
+.contactme {
+    position: relative;
+    color: black;
+    padding-top: 1px;
+    background-color: #000000;
+    color: #ffffff;
+    padding-bottom: 5%;
+}
+
+.title-contact {
+    text-align: center;
+    font-weight: bolder;
+    margin-top: 5%;
+    padding-bottom: 1%;
+}
+
+.contact-img {
+    border: 7px solid #ffffff;
+}
+
+.contactme p {
+    text-align: center;
+    font-size: 24px;
+    font-weight: lighter;
+}
+
+.row-contact {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.border-contact {
+    border: 2px solid #D9D9D9;
+    border-radius: 20px;
+    padding: 20px;
+    background-color: transparent;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    height: 100%;
+    margin-bottom: 5%;
+    transition: transform 0.3s ease;
+}
+
+.border-contact:hover {
+    text-decoration: none;
+    outline: none;
+    transform: scale(1.05);
+}
+
+.content-wrapper {
+    display: flex;
+    align-items: center;
+}
+
+.email,
+.whatsapp,
+.instagram,
+.linkedin,
+.github,
+.line {
+    width: 51px;
+    height: 51px;
+    margin-right: 15px;
+}
+
+.contactme p {
+    font-size: 20px;
+    margin: 0;
+}
+
+.contact-info {
+    margin-bottom: 3%;
+}
+
+
+
+/* FOOTER */
+.footer {
+    background-color: #ffffff;
+    padding: 1.5rem 0;
+    text-align: center;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+
+.footer p {
+    margin: 0;
+    color: #333;
+    font-size: 14px; 
+}
+
+
+
+
+
+
+
+/* MOBILE VERSION */
+@media (max-width: 767px) {
+
+    /* CAROUSEL */
+    #carouselExampleIndicators {
+        height: 50vh; 
+    }
+
+    /* CSS untuk gambar dalam Carousel pada tampilan mobile */
+    .carousel-item img {
+        height: 50vh;
+    }
+
+
+    /* PORTOFOLIO */
+    .row-porto {
+        flex-direction: column; 
+    }
+
+    .porto-porto {
+        width: 100%; 
+        margin-bottom: 3%; 
+    }
+
+
+    
+    /* BANNER */
+    .ban-img {
+        display: block; 
+        margin: 20px auto 0 auto; 
+        width: 250px; /
+    }
+
+    .banner {
+        text-align: center; 
+    }
+
+    .title {
+        font-size: 20px;
+        margin-top: 20px;
+    }
+
+    .col-md-6 {
+        width: 100%;
+    }
+
+
+
+
+    /* ABOUT */
+    .row {
+        flex-direction: column;
+    }
+
+    .about-img {
+        margin-left: auto; 
+        margin-right: auto;
+        margin-bottom: 15px; 
+    }
+
+    .about-name {
+        text-align: left; 
+        margin-left: 0;
+        font-size: 18px;
+        font-weight: bold;
+    }
+    
+    .about1 p {
+        text-align: justify; 
+        margin-left: 0;
+    }
+
+    /* EDUCATION */
+    .title-edu {
+        margin-top: 10%; 
+    }
+    
+
+
+    /* EXPERIENCES */
+    .title-expe {
+        margin-top: 12%; 
+    }
+    
+    .kode {
+        width: 72px;
+        height: 60px;
+        margin-right: 15px;
+        margin-top: 3%;
+        margin-bottom: 3%;
+    }
+    
+    .movie {
+        width: 72px;
+        height: 72px;
+        margin-right: 15px;
+        margin-top: 1%;
+        margin-bottom: 1%;
+    }
+
+    .cube {
+        width: 72px;
+        height: 72px;
+        margin-right: 15px;
+        margin-top: 2%;
+        margin-bottom: 2%;
+    }
+    
+    .keyboard {
+        width: 72px;
+        height: 50px;
+        margin-right: 15px;
+        margin-top: 7%;
+        margin-bottom: 7%;
+    }
+
+
+    /* PORTOFOLIO */
+    .title-porto {
+        margin-top: 12%;
+    }
+    
+    .code1 {
+        width: 72px;
+        height: 60px;
+        margin-right: 15px;
+        margin-top: 1%;
+        margin-bottom: 1%;
+    }
+
+
+    .title-lang {
+        margin-top: 12%;
+    }
+
+
+
+    /* CONTACT */
+    .title-contact {
+        margin-top: 10%;
+    }
+  
+    .contactme p {
+        font-size: 18px;
+    }
+  
+    .row-contact {
+        flex-direction: column; 
+        align-items: center; 
+    }
+  
+    .contact-info {
+        margin-bottom: 5%;
+    }
+  
+    .border-contact {
+        padding: 15px;
+    }
+  
+    .email,
+    .whatsapp,
+    .instagram,
+    .linkedin,
+    .github,
+    .line {
+        width: 35px;
+        height: 35px;
+        margin-right: 10px;
+    }
+  
+    .contact-img {
+        width: 100%;
+        max-width: 300px;
+        height: auto;
+        border: 4px solid #ffffff;
+        margin-bottom: 10%; 
+    }
+
+}
+
+
+
+
+
+
+
+/* DESKTOP VERSION */
+@media (min-width: 992px) {
+
+
+    /* NAVBAR */
+    .navbar {
+      height: 75px;
+    }
+
+    .navbar .navbar-brand {
+        font-size: 30px;
+    }
+
+    .navbar-brand, .nav-link {
+        color: white !important;
+    }
+
+    .nav-link::after {
+        content: '';
+        display: block;
+        border-bottom: 3px solid transparent;
+        width: 100%;
+        margin: auto;
+        padding-bottom: 23px;
+        margin-bottom: -26px;
+        transform: scaleX(0);
+        transform-origin: center bottom; 
+        transition: transform 0.3s ease;
+    }
+    
+    .nav-link:hover::after {
+        transform: scaleX(1);
+        border-color: #FFFFFF;
+    }
+    
+
+
+    /* EXPERIENCES */
+    .kode {
+        width: 72px;
+        height: 60px;
+        margin-right: 15px;
+    }
+    
+    .cube,
+    .movie {
+        width: 72px;
+        height: 72px;
+        margin-right: 15px;
+    }
+    
+    .keyboard {
+        width: 72px;
+        height: 50px;
+        margin-right: 15px;
+    }
+
+    
+
+
+    /* CONTACT */
+    .title-contact {
+        margin-top: 5%;
+    }
+
+    .contact-info {
+        margin-bottom: 3%;
+    }
+
+    .border-contact {
+        padding: 20px;
+    }
+
+    .contact-img {
+        width: 390px;
+        height: 465px;
+        object-fit: cover;
+        object-position: center;
+        border: 7px solid #ffffff;
+    }
+
+    .email,
+    .whatsapp,
+    .instagram,
+    .linkedin,
+    .github,
+    .line {
+        width: 51px;
+        height: 51px;
+        margin-right: 15px;
+    }
+
+    .footer p {
+        font-size: 16px;
+    }
+  }
+
+
+
+
+ /* Responsif untuk Tablet (Portrait) */
+@media (max-width: 1024px) and (min-width: 768px) {
+    /* GENERAL */
+    body {
+        font-size: 16px;
+    }
+
+    /* Navbar */
+    .navbar {
+        padding: 10px 20px;
+    }
+
+    .navbar-nav .nav-item {
+        font-size: 1rem;
+    }
+
+    /* BANNER */
+    .ban-img {
+        width: 80%;
+        margin-left: 10%;
+    }
+
+    /* CAROUSEL */
+    #carouselExampleIndicators {
+        height: 60vh;
+    }
+
+    .carousel-item img {
+        height: 60vh;
+        object-fit: cover;
+    }
+
+    /* ABOUT */
+    .about {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column; 
+        padding: 0 10%; 
+    }
+
+    .about-title {
+        font-size: 1.6rem;
+        font-weight: bolder;
+        margin-bottom: 20px;
+    }
+
+    .about-img {
+        width: 150px;
+        height: 150px; 
+        flex-shrink: 0;
+        margin: 0 0 20px 0; 
+    }
+
+    .about-name {
+        font-size: 1.2rem;
+        text-align: left;
+        margin-left: 0;
+        font-weight: bold;
+        margin-bottom: 15px; 
+    }
+
+    .about1 p {
+        font-size: 1rem; 
+        line-height: 1.6; 
+        text-align: justify;
+        padding-right: 0; 
+        margin-left: 0; 
+    }
+
+    /* Menyesuaikan ukuran kolom */
+    .about-text {
+        max-width: 100%;  
+        flex-grow: 1;
+    }
+
+
+    /* EDUCATION */
+    .title-edu {
+        font-size: 1.5rem;
+    }
+
+    /* EXPERIENCES */
+    .experiences .text-content p {
+        font-size: 16px;
+        margin: 0;
+        font-weight: bold;
+        white-space: nowrap; 
+    }
+
+    /* Menyesuaikan ukuran font untuk teks dalam .skill di bagian experiences */
+    .experiences .skill p {
+        font-size: 16px; 
+        font-weight: bold;
+        margin: 0;
+        white-space: nowrap;
+    }
+
+    .title-expe {
+        font-size: 1.6rem;
+    }
+
+    /* Sesuaikan ukuran gambar */
+    .experiences .kode {
+        width: 72px;
+        height: 60px;
+        margin-right: 15px;
+    }
+
+    .experiences .cube {
+        width: 72px;
+        height: 72px;
+        margin-right: 15px;
+    }
+
+    .experiences .movie {
+        width: 72px;
+        height: 72px;
+        margin-right: 15px;
+    }
+    
+    .experiences .keyboard {
+        width: 72px;
+        height: 50px;
+        margin-right: 15px;
+    }
+
+    .experiences .border-expe {
+        padding: 15px;
+    }
+
+    .experiences .expe-skill {
+        margin-bottom: 5%;
+    }
+
+    .experiences .row-expe {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+    }
+
+    /* PORTOFOLIO */
+    .title-porto {
+        font-size: 1.6rem;
+    }
+    
+    .row-porto {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+
+    .border-porto {
+        padding: 20px;
+    }
+
+    /* LANGUAGE */
+    .title-lang {
+        font-size: 1.6rem;
+    }
+
+    /* CONTACT */
+    .contactme {
+        position: relative;
+        color: black;
+        padding-top: 1px;
+        background-color: #000000;
+        color: #ffffff;
+        padding-bottom: 5%;
+    }
+
+    .title-contact {
+        text-align: center;
+        font-weight: bolder;
+        margin-top: 5%;
+        padding-bottom: 1%;
+    }
+
+    /* PERKECIL GAMBAR SUPAYA SEJAJAR DENGAN BORDER */
+    .title-contact {
+        font-size: 1.6rem;
+    }
+
+    .contact-img {
+        width: 300px;  
+        height: 500px;  
+        border: 7px solid #ffffff;
+        margin-bottom: 20px;
+    }
+
+    .contactme p {
+        text-align: center;
+        font-size: 24px;
+        font-weight: lighter;
+    }
+
+    .row-contact {
+        display: flex;
+        justify-content: space-between;
+        align-items: center; 
+    }
+
+    .border-contact {
+        border: 2px solid #D9D9D9;
+        border-radius: 20px;
+        padding: 15px;  
+        background-color: transparent;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: center;
+        height: 100%;
+        margin-bottom: 5%;
+        transition: transform 0.3s ease;
+        max-width: 100%;
+    }
+
+    .border-contact:hover {
+        text-decoration: none;
+        outline: none;
+        transform: scale(1.05);
+    }
+
+    .content-wrapper {
+        display: flex;
+        align-items: center;
+        max-width: 100%;
+    }
+
+    /* MEMPERKECIL UKURAN IKON AGAR PAS */
+    .email,
+    .whatsapp,
+    .instagram,
+    .linkedin,
+    .github,
+    .line {
+        width: 35px;  
+        height: 35px; 
+        margin-right: 8px;  
+    }
+
+    /* MEMPERKECIL TEKS AGAR TIDAK KELUAR */
+    .text-content {
+        font-size: 13px; 
+        margin: 0;
+        white-space: nowrap;  
+        overflow: hidden; 
+        text-overflow: ellipsis;  
+        max-width: 100%; 
+    }
+
+    .contactme p {
+        font-size: 18px;
+        margin: 0;
+    }
+
+    .contact-info {
+        margin-bottom: 3%;
+    }
+
+    .footer p {
+        font-size: 12px;
+    }
+}
