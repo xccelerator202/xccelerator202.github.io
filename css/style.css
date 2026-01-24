@@ -512,6 +512,38 @@ body.navbar-expanded {
         height: 50vh;
     }
 
+    /* SKILLS */
+    /* Hard & Soft skill jadi ke bawah */
+    .flex-container {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .flex-column {
+        flex-basis: 100%;
+    }
+
+    /* List skill jadi 1 kolom */
+    .skill-grid {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    /* Rapiin title */
+    .skill-title {
+        text-align: center;
+        margin-bottom: 15px;
+    }
+
+    .skill-title::after {
+        margin: 10px auto;
+    }
+
+    /* Ukuran font sedikit dikecilin biar nyaman */
+    .skill-list li {
+        font-size: 14px;
+    }
+
 
     /* PORTOFOLIO */
     .row-porto {
@@ -861,6 +893,7 @@ body.navbar-expanded {
         flex-grow: 1;
     }
 
+    
 
     /* EDUCATION */
     .title-edu {
