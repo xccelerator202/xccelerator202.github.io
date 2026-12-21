@@ -43,5 +43,5 @@ window.addEventListener('scroll', function() {
     lastScrollTop = currentScroll <= 0 ? 0 : currentScroll; // Untuk scroll ke atas di bagian atas halaman
 });
 
-// Tahun otomatis berganti
+// Tahun di footer otomatis update
 document.getElementById("year").textContent = new Date().getFullYear();

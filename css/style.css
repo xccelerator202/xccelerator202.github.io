@@ -60,6 +60,25 @@ body.navbar-expanded {
     margin-top: 100px;
 }
 
+.btn-cv {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 28px;
+    background-color: #000000;
+    color: #ffffff;
+    border: 2px solid #ffffff;
+    border-radius: 8px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.btn-cv:hover {
+    background-color: #ffffff;
+    color: #000000;
+    text-decoration: none;
+}
+
 .ban-img {
     position: relative;
     z-index: 1000;
@@ -79,7 +98,7 @@ body.navbar-expanded {
     padding-top: 5%;
     background-color: #FFFFFF;
     color: #333;  /* Ubah teks menjadi gelap agar lebih kontras dengan latar belakang putih */
-    padding-bottom: 2%;
+    padding-bottom: 5%;
     text-align: center;
     padding-left: 5%; /* Menambahkan padding kiri */
     padding-right: 5%; /* Menambahkan padding kanan */
@@ -120,60 +139,6 @@ body.navbar-expanded {
 }
 
 
-
-
-/* ===== SKILLS ===== */
-.bar-skill {
-    padding-bottom: 3%;
-}
-
-/* Container kiri & kanan */
-.flex-container {
-    display: flex;
-    justify-content: space-between;
-    gap: 40px;
-}
-
-.flex-column {
-    flex-basis: 48%;
-}
-
-/* Title Hard / Soft Skills */
-.skill-title {
-    font-weight: 700;
-    letter-spacing: 0.5px;
-    position: relative;
-}
-
-
-/* Grid 2 kolom per bagian */
-.skill-grid {
-    display: flex;
-    gap: 40px;
-}
-
-/* List styling */
-.skill-list {
-    list-style: disc;
-    padding-left: 20px;
-    margin: 0;
-}
-
-.skill-list li {
-    margin-bottom: 10px;
-    font-size: 15px;
-}
-
-.skill-title::after {
-    content: "";
-    width: 50px;
-    height: 3px;
-    background-color: #000;
-    display: block;
-    margin: 10px;
-}
-
-
 /* Education */
 .education1 {
     position: relative;
@@ -197,8 +162,10 @@ body.navbar-expanded {
     padding: 10px;
     background-color: transparent;
     margin-bottom: 2.5%;
+    height: 100%;
+    display: flex;
+    align-items: center;
 }
-
 .content-wrapper {
     display: flex;
     align-items: center;
@@ -216,7 +183,7 @@ body.navbar-expanded {
     text-align: center;
     font-weight: bolder;
     margin-top: 5%; 
-    padding-bottom: 1%;
+    padding-bottom: 5%;
 }
 
 .title-expe {
@@ -260,7 +227,64 @@ body.navbar-expanded {
     margin-bottom: 3%;
 }
 
+/* EXPERIENCES (versi CV) */
+.experiences .expe-card {
+    border: 2px solid #D9D9D9;
+    border-radius: 20px;
+    padding: 24px 28px;
+    margin-bottom: 24px;
+    text-align: left;
+    font-weight: normal;
+}
 
+.experiences .expe-card:last-child {
+    margin-bottom: 0;
+}
+
+.experiences .expe-company {
+    font-weight: bold;
+    font-size: 22px;
+    margin-bottom: 18px;
+}
+
+.experiences .expe-role {
+    margin-bottom: 22px;
+}
+
+.experiences .expe-role:last-child {
+    margin-bottom: 0;
+}
+
+.experiences .expe-role-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 4px 16px;
+}
+
+.experiences .expe-role-title {
+    font-weight: 600;
+    font-size: 18px;
+}
+
+.experiences .expe-date {
+    font-weight: normal;
+    font-size: 15px;
+    color: #666666;
+}
+
+.experiences .expe-list {
+    margin: 10px 0 0;
+    padding-left: 20px;
+}
+
+.experiences .expe-list li {
+    font-weight: normal;
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 6px;
+}
 
 /* PORTOFOLIO */
 .portofolio1 {
@@ -277,6 +301,68 @@ body.navbar-expanded {
     font-weight: bolder;
     margin-top: 5%;
     padding-bottom: 1%
+}
+
+.porto-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    border: 2px solid #D9D9D9;
+    border-radius: 20px;
+    overflow: hidden;
+    background-color: transparent;
+    color: #ffffff;
+    transition: transform 0.3s ease;
+}
+
+.porto-card:hover {
+    color: #ffffff;
+    text-decoration: none;
+    transform: scale(1.03);
+}
+
+.porto-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.porto-body {
+    padding: 16px 20px 20px;
+}
+
+.porto-title {
+    font-weight: bold;
+    font-size: 20px;
+    margin-bottom: 6px;
+}
+
+.porto-card .carousel-item .porto-img {
+    height: 200px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.porto-card .porto-desc {
+    font-weight: normal;
+    font-size: 15px;
+    line-height: 1.5;
+    color: #cfcfcf;
+    margin: 0;
+}
+
+.porto-soon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    min-height: 260px;
+    background-color: #000000;
+    color: #ffffff;
+    border: 2px solid #ffffff;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 20px;
 }
 
 .row-porto {
@@ -510,38 +596,6 @@ body.navbar-expanded {
     /* CSS untuk gambar dalam Carousel pada tampilan mobile */
     .carousel-item img {
         height: 50vh;
-    }
-
-    /* SKILLS */
-    /* Hard & Soft skill jadi ke bawah */
-    .flex-container {
-        flex-direction: column;
-        gap: 30px;
-    }
-
-    .flex-column {
-        flex-basis: 100%;
-    }
-
-    /* List skill jadi 1 kolom */
-    .skill-grid {
-        flex-direction: column;
-        gap: 0;
-    }
-
-    /* Rapiin title */
-    .skill-title {
-        text-align: center;
-        margin-bottom: 15px;
-    }
-
-    .skill-title::after {
-        margin: 10px auto;
-    }
-
-    /* Ukuran font sedikit dikecilin biar nyaman */
-    .skill-list li {
-        font-size: 14px;
     }
 
 
@@ -792,9 +846,7 @@ body.navbar-expanded {
 
     .contact-img {
         width: 390px;
-        height: 465px;
-        object-fit: cover;
-        object-position: center;
+        height: 700px;
         border: 7px solid #ffffff;
     }
 
@@ -893,7 +945,6 @@ body.navbar-expanded {
         flex-grow: 1;
     }
 
-    
 
     /* EDUCATION */
     .title-edu {
