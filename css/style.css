@@ -351,6 +351,36 @@ body.navbar-expanded {
     margin: 0;
 }
 
+.porto-body-link {
+    display: block;
+    flex: 1;
+    color: inherit;
+}
+
+.porto-body-link:hover {
+    color: inherit;
+    text-decoration: none;
+}
+
+.porto-card {
+    position: relative;
+}
+
+.porto-body-link::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 2;
+}
+
+.porto-card .carousel-control-prev,
+.porto-card .carousel-control-next {
+    z-index: 3;
+}
+
 .porto-soon {
     display: flex;
     align-items: center;
